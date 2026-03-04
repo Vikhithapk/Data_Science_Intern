@@ -1,0 +1,7 @@
+,customer_id,Name,Age,salary,Gender,city,Purchase,Joining_date
+0,101,swathi,27.0,50000.0,female,Hyderabad,5000,2021-05-10
+1,102,keerthana,26.4,16666.666,female,Banglore,2000,2022-01-01
+2,103,supriya,22.0,45000.0,female,Banglore,3000,2023-03-15
+3,103,supriya,22.0,45000.0,female,Banglore,3000,2023-03-15
+4,104,ajay,29.0,15000.0,male,Indore,3500,2020-07-20
+5,105,manikanta,32.0,25000.0,male,Noida,3800,2022-08-27

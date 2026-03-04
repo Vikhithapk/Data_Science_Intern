@@ -1,0 +1,47 @@
+what is plotly?
+Plotly is a Python visualization library used to create interactive charts and dashboards like line charts, bar charts, heatmaps, and financial charts.
+what are the different interfaces available in the plotly?
+plotly.express (px):
+Simple, one-line charts
+Fast and beginner-friendly
+plotly.graph_objects (go):
+Advanced customization
+Used for dashboards and complex visuals
+difference between plotly express and graph objects?
+Plotly Express          | Graph Objects    
+                        |
+Simple syntax           | Detailed control      
+One-line charts         | Manual chart building 
+Less customization      | Highly customizable   
+Best for quick analysis | Best for dashboards   
+how do you export plotly charts?
+PNG image
+HTML file
+PDF
+fig.write_html("chart.html")
+how to make interactive dashboards?
+Combine:
+Multiple charts
+Subplots layout
+Filters or dropdowns
+Interactive hover, zoom, select
+Plotly automatically provides interactivity.
+what is dashboard?
+A dashboard is a visual summary of data using multiple charts on one screen to monitor performance or trends.
+how to create a dashboard?
+Prepare data
+ Create charts
+ Combine using subplots
+ Add title and layout
+ Display or export
+what is the use of heatmap?
+A heatmap shows relationship or intensity using colors.
+what are the different types of dashboards available?
+Operational Dashboard:
+Real-time monitoring
+Example: live sales tracking
+Analytical Dashboard:
+Data analysis and trends
+Strategic Dashboard:
+Long-term decision making
+Example: yearly performance

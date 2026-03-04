@@ -1,0 +1,13 @@
+dash framework:
+it is used to build interactive dashboards to make a production ready for the industry use
+we can easily understand the insights and patterns and take some data driven decisions
+dash framework:
+we can easily create ui components where it consits of buttons,dropdowns and even sliders
+we connect easily with databases and apis
+clicking on any one vizulaization we can see all the changes in the entire dashboard
+types of dashboard framework:
+>>>>>python based:
+1.streamlit
+user friendly
+very helpful for building ai applications
+it converts python scripts to web applications

@@ -1,0 +1,60 @@
+seaborn:
+it is a python library which is used to build interactive vizulaizations
+this library makes us easy to understand the statistical representation
+we can easily understand the patterns and relationships inside the data
+with the help of this vizualizations we can easily take some data driven decisions
+seaborn has different categories while plotting the data
+categorical plots
+distribution plots
+regression plots
+matrix plots
+relational plots
+multi plot grids
+categorical plots:
+it is used to vizualize the data on different categories
+
+barplot()
+boxplot()
+violinplot()
+countplot()
+stripplot()
+factorplot()
+distribution plots:
+whenever we want to see the distributions between univaraite and bivariate analysis
+
+jointplot
+distplot
+pairplot
+rugplot
+regression plot:
+it is used to show the data columns relationships in a linear way
+
+lmplot
+regplot
+matrix plot:
+
+it is used to show the data in a matrix form
+
+heatmap
+relational plot:
+it is used to show the relationships between two variables
+
+relplot()
+scatterplot()
+lineplot()
+multi plot grids:
+
+it is used to vizualize multiple instances of the same plot on different subsets of data
+
+facetgrid
+barplot:it is used to display the aggregated values(mean,min,max) for different categories of data
+lineplot:it is used to display the relationship between two numeric columns in a continuous line
+scatterplot:it is used to show the relationship between two columns(input/output)
+countplot:it is used to show the count of observations in each category
+histogram:it is used to show the distributions of the data
+kde:it is used to show the kernel density estimator how the curve of the data is representating the viz
+boxplot:used to display the outliers inside the data
+violinplot:combination of boxplot and kde plot
+heatmap:it is used to show the correlation of the data in a matrix form
+pairplot:used to  show all the numeric columns(scatterplot,kde,hist)
+lmpoint:scatter plot with regression line

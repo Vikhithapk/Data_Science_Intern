@@ -1,0 +1,8 @@
+| customer_id | Name      | Age  | salary | Gender | city      | Purchase | Joining_date | join_month | join_day  |
+| ----------- | --------- | ---- | ------ | ------ | --------- | -------- | ------------ | ---------- | --------- |
+| 101         | swathi    | 27.0 | 50000  | Female | Hyderabad | 5000     | 2021-05-10   | May        | Monday    |
+| 102         | keerthana | 26.4 | NaN    | Female | Banglore  | 2000     | 2022-01-01   | January    | Saturday  |
+| 103         | supriya   | 22.0 | 45000  | F      | NaN       | 3000     | 2023-03-15   | March      | Wednesday |
+| 103         | supriya   | 22.0 | 45000  | F      | NaN       | 3000     | 2023-03-15   | March      |           |
+| 104         | anusha    | 24.0 | 40000  | Female | Chennai   | 4000     | 2020-11-20   | November   | Friday    |
+| 105         | anusha    | 24.0 | 40000  | Female | Chennai   | 4000     | 2021-09-15   | September  | Wednesday |

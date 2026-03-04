@@ -1,0 +1,44 @@
+What is seaborn? How is it different from matplotlib?
+Seaborn is a Python data visualization library built on top of matplotlib.
+-->Mathplotlib is basic plotting and more manual work.
+-->seaborn is prettier graphs and it is having less code,built for statistical data.
+How to install seaborn?
+pip instal seaborn
+Difference between countplot() and barplot().
+countplot():
+Shows number of observations in each category.
+No need to calculate values.
+barplot():
+Shows average(means) if a numeric variable for each category
+How to create a boxplot in seaborn?
+sns.boxplot(x="Category", y="Sales", data=data)
+plt.show()
+here it shows distribution, median and outliers.
+What is the use of hue parameter?
+Adds an extra grouping variable using different colors.
+sns.boxplot(x="Category", y="Sales", hue="Region", data=data)
+What is kdeplot?
+Kernal Density Estimation plot.
+it shows smooth distribution curve of data.
+What is the use of jointplot?
+Shows relationship between two variables
+sns.jointplot(x="Sales", y="Profit", data=data)
+What is pairplot()? Importance?
+Shows pairwise relationships between all numeric columns.
+Difference between distplot() and histplot()
+distplot():
+Old function, lessly recommended.
+histplot():
+New replacement.
+More flexible and modern.
+How to create a heatmap?
+sns.heatmap(data.corr(), annot=True)
+plt.show()
+it shows values using colors.
+How to create a histplot?
+sns.histplot(data["Sales"], kde=True)
+plt.show()
+How to visualize correlation matrix?
+corr = data.corr()
+sns.heatmap(corr, annot=True, cmap="coolwarm")
+plt.show()

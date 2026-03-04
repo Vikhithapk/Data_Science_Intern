@@ -1,0 +1,52 @@
+Numpy----------mathematical calculations
+Pandas-----------data manipulation
+Matplotlib--------data vizualization
+Seaborn--------statistical data vizualization
+plotly:
+it is used for vizualizing the data in a interactive way where we can built:
+dashboards
+web based vizuzlizations
+3d plots
+effective charts/graphs
+with the help of plotly library we can
+Zoom
+click
+pan
+build dashboards for ready applications
+we can easily integrate the plotly library with different libraries like numpy and pandas
+pip install plotly
+import plotly.express as px
+plotly consists of different plots like:
+line plot
+scatter plot
+histogram
+bar chart
+heat map
+box plot
+pie chart
+area plot 
+3d vizualization
+1.line plot:
+line plot is used to show the trends in the dataset
+mainly used in:
+time series analysis
+trends in the dataset
+stock prices
+growth analysis
+2.scatter plot:
+it is used to show the relationships between the variables
+3.Histograms:
+it is used for the data distribution analysis
+4.Bar chart:
+it is used for comparing the categorical data
+sales by region
+count analysis
+5.Heat map:
+it is used for the correlation analysis
+where it shows the matrix form
+6.Box plot:
+it is used for the outlier detection
+7.pie chart
+it is used to show the percentage distribution
+3.Histograms:
+it is used for the data distribution analysis

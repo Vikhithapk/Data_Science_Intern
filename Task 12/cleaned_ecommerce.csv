@@ -1,0 +1,6 @@
+customer_id,order_id,gender,age,city,product_name,quantity,price,quality,order_date,order_month,order_day
+101,1001,female,27,Hyderabad,headphones,1,1500,Good,2021-05-10,May,Monday
+102,1002,female,27,Banglore,t-shirts,2,700,Average,2022-01-01,January,Saturday
+103,1003,female,22,Banglore,watches,3,1500,Good,2023-03-15,March,Wednesday
+104,1004,male,29,Indore,ac,1,65000,Excellent,2020-07-20,July,Monday
+105,1005,male,32,Noida,mobiles,4,80000,Excellent,2022-08-27,August,Saturday
